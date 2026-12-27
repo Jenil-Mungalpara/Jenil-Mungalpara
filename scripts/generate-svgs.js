@@ -22,7 +22,6 @@ function capitalize(str) {
 }
 
 function buildHeroSvg(data) {
-  const publicRepos = data.github?.publicRepos ?? 20;
   const cfRank = capitalize(data.codeforces?.rank || 'Specialist');
   const lcBadge = data.leetcode?.badge || 'Knight';
 
@@ -158,18 +157,12 @@ function buildHeroSvg(data) {
   <rect class="cursor" x="703" y="119" width="8" height="16" rx="2" fill="#A78BFA" />
 
   <!-- Pills row -->
-  <g transform="translate(0, 166)">
-    <rect x="92" y="0" width="164" height="30" rx="8" fill="rgba(124,58,237,0.18)" stroke="rgba(167,139,250,0.4)" />
-    <text x="174" y="19" text-anchor="middle" class="badge-text">🎓 CGPA 9.42 / 10.0</text>
+  <g transform="translate(0, 162)">
+    <rect x="226" y="0" width="204" height="32" rx="9" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.42)" />
+    <text x="328" y="20" text-anchor="middle" class="badge-text">🏆  4× Hackathon Finalist</text>
 
-    <rect x="268" y="0" width="176" height="30" rx="8" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.38)" />
-    <text x="356" y="19" text-anchor="middle" class="badge-text">🏆 4× Hackathon Finalist</text>
-
-    <rect x="456" y="0" width="168" height="30" rx="8" fill="rgba(245,158,11,0.14)" stroke="rgba(251,191,36,0.38)" />
-    <text x="540" y="19" text-anchor="middle" class="badge-text">⚔️ CF ${escapeXml(cfRank)} • LC ${escapeXml(lcBadge)}</text>
-
-    <rect x="636" y="0" width="152" height="30" rx="8" fill="rgba(232,121,249,0.14)" stroke="rgba(232,121,249,0.38)" />
-    <text x="712" y="19" text-anchor="middle" class="badge-text">📦 ${escapeXml(publicRepos)} Public Repos</text>
+    <rect x="448" y="0" width="206" height="32" rx="9" fill="rgba(245,158,11,0.14)" stroke="rgba(251,191,36,0.42)" />
+    <text x="551" y="20" text-anchor="middle" class="badge-text">⚔️  CF ${escapeXml(cfRank)} • LC ${escapeXml(lcBadge)}</text>
   </g>
 </svg>`;
 }
