@@ -159,10 +159,7 @@
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
-## 🌐 Additional Info & Connect
-
-- **Languages:** English, Hindi (Native), Gujarati (Native)
-- **Interests:** Competitive Programming, Algorithm Optimization, Web Development
+## 📫 Let's Connect
 
 <div align="center">
 

@@ -39,7 +39,7 @@
     <text x="26" y="118" class="val" fill="#38BDF8">1466</text>
 
     <text x="166" y="88" class="label">CURRENT</text>
-    <text x="166" y="118" class="val" fill="#E2E8F0">1378</text>
+    <text x="166" y="118" class="val" fill="#E2E8F0">1466</text>
 
     <text x="296" y="88" class="label">SOLVED</text>
     <text x="296" y="118" class="val" fill="#34D399">1000+</text>
@@ -63,10 +63,10 @@
     <text x="26" y="118" class="val" fill="#FCD34D">1876</text>
 
     <text x="166" y="88" class="label">CURRENT</text>
-    <text x="166" y="118" class="val" fill="#E2E8F0">1820</text>
+    <text x="166" y="118" class="val" fill="#E2E8F0">1876</text>
 
     <text x="296" y="88" class="label">SOLVED</text>
-    <text x="296" y="118" class="val" fill="#34D399">467</text>
+    <text x="296" y="118" class="val" fill="#34D399">400+</text>
 
     <text x="26" y="146" class="meta">Progress to Guardian (2150)</text>
     <text x="374" y="146" text-anchor="end" class="meta">87%</text>
