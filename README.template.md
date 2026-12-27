@@ -35,7 +35,6 @@
 | Institution | Degree / Program | Timeline | Performance |
 |---|---|---|---|
 | **Nirma University**, Ahmedabad, Gujarat | B.Tech in Computer Science and Engineering | Jul 2024 – Apr 2028 | **CGPA: 9.42 / 10.0** |
-| **Royal Science School**, Dhoraji, Gujarat | Higher Secondary (Science – A Group) | Jun 2022 – Apr 2024 | **99.48 Percentile (A1 Grade)** |
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
@@ -134,7 +133,7 @@
 
 ## 🤝 Leadership & Extracurricular
 
-**CodeAdda – Programming Club, Nirma University** — *Joint Secretary* (`Nov 2025 – Present`)
+**CodeAdda – Programming Club, Nirma University** — *Joint Secretary* (`Nov 2026 – Present`)
 - Organized coding workshops and competitive programming contests for **100+ students**.
 - Designed and authored multiple algorithmic problems hosted on **Codeforces**.
 - Mentored junior students in **DSA** and competitive programming strategies.
