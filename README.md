@@ -58,7 +58,7 @@
 
 <!-- CP_SUMMARY_START -->
 - ⚡ **Codeforces Specialist** (Max Rating: **1466**, Handle: `Jenil_Mungalpara`) — Solved **1000+** problems; proficient in Greedy Algorithms, Math, and Dynamic Programming.
-- 🧠 **LeetCode Knight** (Max Rating: **1876**, Handle: `Jenil_Mungalpara`) — Solved **400+** DSA problems involving graphs, DP, trees, strings, and arrays.
+- 🧠 **LeetCode Knight** (Max Rating: **1876**, Handle: `Jenil_Mungalpara`) — Solved **467** DSA problems involving graphs, DP, trees, strings, and arrays.
 <!-- CP_SUMMARY_END -->
 
 <img width="100%" src="./assets/divider.svg" alt="" />
@@ -148,7 +148,11 @@
 <!-- LATEST_ACTIVITY_START -->
 | Repository | Description | Language |
 |---|---|---|
-| [Jenil-Mungalpara](https://github.com/Jenil-Mungalpara/Jenil-Mungalpara) | Dynamic GitHub profile README powered by CI/CD & CSS-animated SVGs | JavaScript |
+| [**Protocols-implementation**](https://github.com/Jenil-Mungalpara/Protocols-implementation) | Active repository | `JavaScript` |
+| [**AI_Voice_Assistant_Saas**](https://github.com/Jenil-Mungalpara/AI_Voice_Assistant_Saas) ⭐ 1 | Active repository | `JavaScript` |
+| [**Jenil-Mungalpara**](https://github.com/Jenil-Mungalpara/Jenil-Mungalpara) | Active repository | `JavaScript` |
+| [**DAA**](https://github.com/Jenil-Mungalpara/DAA) | Active repository | `—` |
+| [**Hotel_Management**](https://github.com/Jenil-Mungalpara/Hotel_Management) | Active repository | `C++` |
 <!-- LATEST_ACTIVITY_END -->
 
 <img width="100%" src="./assets/divider.svg" alt="" />
@@ -179,7 +183,7 @@
 <br />
 
 <!-- LAST_UPDATED_START -->
-<sub>🔄 Auto-updated by GitHub Actions on **2026-12-27 03:43 UTC**</sub>
+<sub>🔄 Auto-updated by GitHub Actions on **2026-12-27 03:44 UTC**</sub>
 <!-- LAST_UPDATED_END -->
 
 <br /><br />
