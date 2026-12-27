@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="100" viewBox="0 0 880 100" fill="none">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="880" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#E879F9" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+  <style>
+    .ft { font-family: 'SFMono-Regular', Consolas, monospace; font-size: 11.5px; fill: #E2E8F0; font-weight: 600; }
+    .sub { font-family: 'SFMono-Regular', Consolas, monospace; font-size: 10px; fill: #E9D5FF; opacity: 0.9; }
+  </style>
+  <path d="M0 40 C220 10, 440 70, 660 35 C770 18, 830 28, 880 35 L880 100 L0 100 Z" fill="url(#waveGrad2)">
+    <animate attributeName="d"
+      values="M0 40 C220 10, 440 70, 660 35 C770 18, 830 28, 880 35 L880 100 L0 100 Z;
+              M0 28 C220 65, 440 12, 660 44 C770 55, 830 22, 880 30 L880 100 L0 100 Z;
+              M0 40 C220 10, 440 70, 660 35 C770 18, 830 28, 880 35 L880 100 L0 100 Z"
+      dur="9s" repeatCount="indefinite" />
+  </path>
+  <path d="M0 52 C240 28, 460 72, 700 42 C790 30, 845 45, 880 48 L880 100 L0 100 Z" fill="url(#waveGrad)">
+    <animate attributeName="d"
+      values="M0 52 C240 28, 460 72, 700 42 C790 30, 845 45, 880 48 L880 100 L0 100 Z;
+              M0 45 C240 72, 460 28, 700 56 C790 64, 845 36, 880 42 L880 100 L0 100 Z;
+              M0 52 C240 28, 460 72, 700 42 C790 30, 845 45, 880 48 L880 100 L0 100 Z"
+      dur="7s" repeatCount="indefinite" />
+  </path>
+  <text x="440" y="70" text-anchor="middle" class="ft">Thanks for stopping by!  •  Let's build something impactful together</text>
+  <text x="440" y="88" text-anchor="middle" class="sub">Auto-synced via GitHub Actions  •  Last updated: 2026-12-27 03:36 UTC</text>
+</svg>

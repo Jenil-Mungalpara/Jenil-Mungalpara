@@ -1,29 +1,50 @@
-name: Update README Dynamically
+name: Update Dynamic README & SVGs
 
 on:
   schedule:
-    - cron: '0 */12 * * *' # Runs every 12 hours
-  workflow_dispatch: # Allows manual trigger
+    - cron: '0 */12 * * *' # Refresh every 12 hours
+  push:
+    branches:
+      - main
+    paths:
+      - 'README.template.md'
+      - 'update-readme.js'
+      - 'scripts/**'
+      - '.github/workflows/update-readme.yml'
+  workflow_dispatch: # Allow manual run from GitHub Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-update
+  cancel-in-progress: true
 
 jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '20'
 
-      - name: Run Update Script
+      - name: Generate Dynamic SVGs & README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node update-readme.js
 
       - name: Commit and Push Changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "docs: dynamic README update" || exit 0
+          git add README.md assets/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "docs: dynamic README & animated SVG update [skip ci]"
           git push

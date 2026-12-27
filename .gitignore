@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Local planning / scratch
+plan.md
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

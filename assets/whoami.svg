@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="258" viewBox="0 0 880 258" fill="none">
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="880" y2="258" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="tBorder" x1="0" y1="0" x2="880" y2="258" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+  <style>
+    .mono {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 13px;
+    }
+    .hdr { fill: #94A3B8; font-size: 12px; font-weight: 600; }
+    .kw { fill: #C084FC; font-weight: 600; }
+    .var { fill: #7DD3FC; }
+    .key { fill: #93C5FD; }
+    .str { fill: #86EFAC; }
+    .num { fill: #FCD34D; }
+    .punc { fill: #CBD5E1; }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <rect x="1" y="1" width="878" height="256" rx="14" fill="url(#tBg)" stroke="url(#tBorder)" stroke-width="1.5" />
+  <path d="M1 15C1 7.26801 7.26801 1 15 1H865C872.732 1 879 7.26801 879 15V38H1V15Z" fill="#161B22" />
+  <line x1="1" y1="38" x2="879" y2="38" stroke="#30363D" stroke-width="1" />
+
+  <circle cx="24" cy="20" r="6" fill="#FF5F56" />
+  <circle cx="44" cy="20" r="6" fill="#FFBD2E" />
+  <circle cx="64" cy="20" r="6" fill="#27C93F" />
+  <text x="440" y="24" text-anchor="middle" class="mono hdr">jenil@nirma-univ: ~/profile.ts</text>
+
+  <g transform="translate(26, 66)" class="mono">
+    <text y="0"><tspan class="kw">const</tspan> <tspan class="var">jenil</tspan> <tspan class="punc">= {</tspan></text>
+    <text y="24">  <tspan class="key">role</tspan><tspan class="punc">:</tspan>       <tspan class="str">"Full-Stack Developer &amp; Competitive Programmer"</tspan><tspan class="punc">,</tspan></text>
+    <text y="48">  <tspan class="key">education</tspan><tspan class="punc">:</tspan>  <tspan class="str">"B.Tech CSE @ Nirma University (2024–2028) • CGPA 9.42/10.0"</tspan><tspan class="punc">,</tspan></text>
+    <text y="72">  <tspan class="key">leadership</tspan><tspan class="punc">:</tspan> <tspan class="str">"Joint Secretary @ CodeAdda — Programming Club (Nov 2025–Present)"</tspan><tspan class="punc">,</tspan></text>
+    <text y="96">  <tspan class="key">ratings</tspan><tspan class="punc">:</tspan>    <tspan class="punc">{</tspan> <tspan class="key">codeforces</tspan><tspan class="punc">:</tspan> <tspan class="str">"Specialist (1466)"</tspan><tspan class="punc">,</tspan> <tspan class="key">leetcode</tspan><tspan class="punc">:</tspan> <tspan class="str">"Knight (1876)"</tspan> <tspan class="punc">},</tspan></text>
+    <text y="120">  <tspan class="key">stack</tspan><tspan class="punc">:</tspan>      <tspan class="punc">[</tspan><tspan class="str">"C/C++"</tspan><tspan class="punc">,</tspan> <tspan class="str">"JavaScript"</tspan><tspan class="punc">,</tspan> <tspan class="str">"TypeScript"</tspan><tspan class="punc">,</tspan> <tspan class="str">"React"</tspan><tspan class="punc">,</tspan> <tspan class="str">"Node.js"</tspan><tspan class="punc">,</tspan> <tspan class="str">"MongoDB"</tspan><tspan class="punc">,</tspan> <tspan class="str">"PostgreSQL"</tspan><tspan class="punc">],</tspan></text>
+    <text y="144">  <tspan class="key">contact</tspan><tspan class="punc">:</tspan>    <tspan class="str">"jenilmungalpara43@gmail.com"</tspan><tspan class="punc">,</tspan></text>
+    <text y="168"><tspan class="punc">};</tspan> <tspan fill="#64748B">// updated automatically via GitHub Actions</tspan></text>
+    <rect class="cursor" x="355" y="156" width="8" height="15" rx="2" fill="#38BDF8" />
+  </g>
+</svg>
